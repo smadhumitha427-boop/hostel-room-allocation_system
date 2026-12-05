@@ -23,4 +23,5 @@
 hs_err_pid*
 replay_pid*
 
-# This project bin/ hostel_data.txt .vscode/
+# This project bin/
+ hostel_data.txt .vscode/
